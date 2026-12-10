@@ -1,0 +1,211 @@
+{
+  "clan_name": "Your Clan Name",
+  "season_type": "permanent",
+  "notes": "Set clan_name to your clan name. Points are awarded for positive KC increases in the latest Wise Old Man group snapshot. Edit boss point values as desired before starting.",
+  "bosses": {
+    "abyssal_sire": {
+      "name": "Abyssal Sire",
+      "points": 3
+    },
+    "alchemical_hydra": {
+      "name": "Alchemical Hydra",
+      "points": 5
+    },
+    "artio": {
+      "name": "Artio",
+      "points": 3
+    },
+    "barrows_chests": {
+      "name": "Barrows Chests",
+      "points": 1
+    },
+    "bryophyta": {
+      "name": "Bryophyta",
+      "points": 1
+    },
+    "callisto": {
+      "name": "Callisto",
+      "points": 5
+    },
+    "calvarion": {
+      "name": "Calvar'ion",
+      "points": 3
+    },
+    "cerberus": {
+      "name": "Cerberus",
+      "points": 3
+    },
+    "chaos_elemental": {
+      "name": "Chaos Elemental",
+      "points": 3
+    },
+    "chaos_fanatic": {
+      "name": "Chaos Fanatic",
+      "points": 2
+    },
+    "commander_zilyana": {
+      "name": "Commander Zilyana",
+      "points": 3
+    },
+    "corporeal_beast": {
+      "name": "Corporeal Beast",
+      "points": 5
+    },
+    "crazy_archaeologist": {
+      "name": "Crazy Archaeologist",
+      "points": 1
+    },
+    "dagannoth_prime": {
+      "name": "Dagannoth Prime",
+      "points": 3
+    },
+    "dagannoth_rex": {
+      "name": "Dagannoth Rex",
+      "points": 3
+    },
+    "dagannoth_supreme": {
+      "name": "Dagannoth Supreme",
+      "points": 3
+    },
+    "deranged_archaeologist": {
+      "name": "Deranged Archaeologist",
+      "points": 1
+    },
+    "duke_sucellus": {
+      "name": "Duke Sucellus",
+      "points": 5
+    },
+    "general_graardor": {
+      "name": "General Graardor",
+      "points": 3
+    },
+    "giant_mole": {
+      "name": "Giant Mole",
+      "points": 1
+    },
+    "grotesque_guardians": {
+      "name": "Grotesque Guardians",
+      "points": 3
+    },
+    "hespori": {
+      "name": "Hespori",
+      "points": 2
+    },
+    "kalphite_queen": {
+      "name": "Kalphite Queen",
+      "points": 3
+    },
+    "king_black_dragon": {
+      "name": "King Black Dragon",
+      "points": 1
+    },
+    "kraken": {
+      "name": "Kraken",
+      "points": 2
+    },
+    "kreearra": {
+      "name": "Kree'arra",
+      "points": 3
+    },
+    "kril_tsutsaroth": {
+      "name": "K'ril Tsutsaroth",
+      "points": 3
+    },
+    "leviathan": {
+      "name": "The Leviathan",
+      "points": 5
+    },
+    "mimic": {
+      "name": "The Mimic",
+      "points": 2
+    },
+    "nex": {
+      "name": "Nex",
+      "points": 5
+    },
+    "nightmare": {
+      "name": "The Nightmare",
+      "points": 5
+    },
+    "obor": {
+      "name": "Obor",
+      "points": 1
+    },
+    "phantom_muspah": {
+      "name": "Phantom Muspah",
+      "points": 3
+    },
+    "phosanis_nightmare": {
+      "name": "Phosani's Nightmare",
+      "points": 5
+    },
+    "sarachnis": {
+      "name": "Sarachnis",
+      "points": 2
+    },
+    "scorpia": {
+      "name": "Scorpia",
+      "points": 2
+    },
+    "skotizo": {
+      "name": "Skotizo",
+      "points": 2
+    },
+    "sol_heredit": {
+      "name": "Sol Heredit",
+      "points": 5
+    },
+    "spindel": {
+      "name": "Spindel",
+      "points": 3
+    },
+    "tempoross": {
+      "name": "Tempoross",
+      "points": 2
+    },
+    "the_leviathan": {
+      "name": "The Leviathan",
+      "points": 5
+    },
+    "the_whisperer": {
+      "name": "The Whisperer",
+      "points": 5
+    },
+    "vardorvis": {
+      "name": "Vardorvis",
+      "points": 5
+    },
+    "venenatis": {
+      "name": "Venenatis",
+      "points": 5
+    },
+    "vetion": {
+      "name": "Vet'ion",
+      "points": 5
+    },
+    "vorkath": {
+      "name": "Vorkath",
+      "points": 2
+    },
+    "zulrah": {
+      "name": "Zulrah",
+      "points": 2
+    },
+    "tztok_jad": {
+      "name": "TzTok-Jad",
+      "points": 5
+    },
+    "tztok_jad_kills": {
+      "name": "TzTok-Jad",
+      "points": 5
+    },
+    "tzkal_zuk": {
+      "name": "TzKal-Zuk",
+      "points": 5
+    },
+    "zalcano": {
+      "name": "Zalcano",
+      "points": 2
+    }
+  }
+}
